@@ -15,3 +15,9 @@ from .hierarchy import Merge as Merge
 from .cut import threshold_cut as threshold_cut
 from .purity import purity as purity
 from .best_overlap import best_overlap as best_overlap
+from .complete_link import ConsensusMerge as ConsensusMerge
+from .evidence_consensus import EvidenceConsensus as EvidenceConsensus
+from .evidence_consensus import evidence_consensus as evidence_consensus
+from .pair_evidence import PairBudgetExceeded as PairBudgetExceeded
+from .pair_evidence import PairEvidence as PairEvidence
+from .consensus_cut import ConsensusCut, consensus_cut
